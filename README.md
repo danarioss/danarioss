@@ -1,4 +1,7 @@
-## Hi there 👋
+## Hello! 
+### My name is Dana. I graduated from William Woods University with a B.S. in Cybersecurity on 2/13/2026. I'm currently working on projects and studying for the Security+ certification. I 
+### I'm open to collaborating, connecting, and any feedback! 
+### **Email**: danacybersec@gmail.com
 
 <!--
 **danarioss/danarioss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
