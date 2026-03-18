@@ -1,5 +1,5 @@
 ## Hello! 
-### My name is Dana. I graduated from William Woods University with a B.S. in Cybersecurity on 2/13/2026. I'm currently working on projects and studying for the Security+ certification. I'm currently looking for an entry level job in IT, cybersecurity, or information security.
+### My name is Dana. I graduated from William Woods University with a B.S. in Cybersecurity on 2/13/2026. I'm currently working on projects and studying for the Security+ and Generative AI certification with the College of the Desert PaCE program! I'm currently looking for an entry level job in AI, IT, cybersecurity, or information security.
 ### I'm open to collaborating, connecting, and any feedback! 
 ### **Email**: danacybersec@gmail.com
 
